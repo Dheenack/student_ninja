@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Django Template Demo</title>
+</head>
+<body>
+
+<h1>Student Marks</h1>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Mark</th>
+    </tr>
+
+    {% for s in students %}
+    <tr>
+        <td>{{ s.name }}</td>
+        <td>{{ s.mark }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>
